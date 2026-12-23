@@ -1,0 +1,113 @@
+<header class="header-2 font-quicksand theme-4" id="page-header">
+<div class="header-holder">
+<div class="container">
+<div class="row header-2-header-row">
+<div class="col-xs-6 col-sm-3 header-2-logo-col">
+<div class="logo">
+<a href="index.html">
+<img alt="Travel Logo" src="assets/images/header-2-logo.png?v=1798003663"/>
+</a>
+</div>
+</div>
+<div class="col-xs-6 col-sm-9 header-2-nav-col">
+<nav class="navbar navbar-default" id="nav">
+<div class="navbar-header">
+<button aria-expanded="false" class="navbar-toggle collapsed" data-target="#dynamic-header" data-toggle="collapse" type="button">
+<span class="sr-only">Toggle navigation</span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+</div>
+<div class="collapse navbar-collapse" id="dynamic-header"><ul class="nav navbar-nav navbar-right main-navigation text-uppercase font-lato"><li><a href="index.html">Home</a></li><li><a href="About_Us.html">About Us</a></li><li><a href="Courses.html">Courses</a></li><li><a href="Blog.html">Blog</a></li><li><a href="Contact_Us.html">Contact Us</a></li></ul></div>
+</nav>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="header-2-hero text-center main-header-section" style="background:url('assets/images/header-2-bg.jpg') center/cover no-repeat;?v=1798003663">
+<span class="header-2-overlay"></span>
+<div class="container">
+<div class="header-2-hero-content">
+<div class="header-2-eyebrow">
+<span></span>
+
+                YOUR JOURNEY STARTS HERE
+
+                <span></span>
+</div>
+<p class="header-2-tagline">Explore beyond the ordinary</p>
+<h1 class="header-2-heading">
+
+                Discover The World.<br/>
+<span>Experience More.</span>
+</h1>
+<p class="header-2-description">
+
+                From breathtaking landscapes to unforgettable experiences,
+
+                let us help you plan your next great escape.
+
+            </p>
+</div>
+<div class="header-2-bottom">
+<span><i class="fa fa-check-circle"></i> Handpicked Destinations</span>
+<span><i class="fa fa-check-circle"></i> Memorable Experiences</span>
+<span><i class="fa fa-check-circle"></i> Hassle-free Travel</span>
+</div>
+</div>
+</section>
+<script>
+
+(function () {
+
+    function initHeader2() {
+
+        var header = document.getElementById('page-header');
+
+        if (!header) return;
+
+
+
+        function handleScroll() {
+
+            header.classList.toggle('sticky', window.scrollY > 40);
+
+        }
+
+
+
+        handleScroll();
+
+        window.addEventListener('scroll', handleScroll, { passive: true });
+
+
+
+        window.addEventListener('pageshow', handleScroll);
+
+    }
+
+
+
+    if (document.readyState === 'loading') {
+
+        document.addEventListener('DOMContentLoaded', initHeader2);
+
+    } else {
+
+        initHeader2();
+
+    }
+
+})();
+
+</script>
+<section class="header-breadcrumb-section" style="background:url('assets/images/header-breadcrumb-section-bg.jpg') no-repeat center/cover;?v=1798003663">
+<div class="container text-center">
+<h1 class="header-breadcrumb-section-title"><span class="Page_name">Page Name</span></h1>
+<p class="header-breadcrumb-section-breadcrumb">
+<a href="index.html">Home</a> &gt; <span class="Page_name">Page Name</span>
+</p>
+</div>
+</section>
